@@ -8,8 +8,8 @@ necessary tools:
 [`LED lights`](https://www.amazon.com/Livingpai-Changing-Bluetooth-Control-Bedroom/dp/B08M9GYQDM/)
 
 First you will need to plug your **arduino** into your computer that the 
-minecraft server will be hosted on. Then you can use the **Arduino** **IDE** 
-to determine the _port_ that the arduino is on. Copy down that _port_, for 
+minecraft server will be hosted on. Then you can use the **Arduino** **IDE** or the provided port_finder.py file 
+to indentify the _port_ that the arduino is on. Copy down that _port_, for 
 example `COM5`. Then you want to go to the variables file in 
 `me.braden.variables` and alter the _port_ to whatever the _port_ 
 that you had gathered from the **Arduino IDE** earlier. In the case that you are using the plugin directly 
